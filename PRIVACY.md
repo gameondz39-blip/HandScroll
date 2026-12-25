@@ -1,6 +1,6 @@
 # سياسة الخصوصية - تمرير باليد
 
-- **الكاميرا:** تُستعمل للتعرف على إشارات اليد. تُعالج الصور داخل جهازك ولا تُحفظ ولا تُرسل.
+- **الكاميرا:** تُستعمل للتعرف على إشارات اليد، وعلى حركة الوجه والعينين والرمش في وضع المؤشر. تُعالج الصور داخل جهازك ولا تُحفظ ولا تُرسل.
 - **خدمة إمكانية الوصول (AccessibilityService):** لمعرفة التطبيق المفتوح، وتنفيذ التمرير والنقر حسب إشاراتك، وعرض نافذة موقع اليد. لا يُجمع محتوى الشاشة ولا يُحفظ ولا يُشارك.
 - **الإعلانات:** تعرض الشاشة الرئيسية إعلانات Google AdMob، التي قد تجمع معرّف الإعلان وعنوان IP ومعلومات الجهاز والتفاعل مع الإعلان. التفاصيل: https://policies.google.com/technologies/partner-sites
 - **البيانات:** إعداداتك تُحفظ على جهازك. صور الكاميرا ومحتوى الشاشة لا تُرسل إطلاقاً.
@@ -11,4 +11,4 @@
 
 # Privacy Policy - HandScroll
 
-The camera is used only to recognise hand gestures, processed on the device; no images are stored or sent. The AccessibilityService detects the foreground app, performs swipes and taps from your gestures and shows a hand overlay; screen content is not collected or shared. Only your settings are stored locally. The main screen shows Google AdMob ads, which may collect the advertising ID, IP address, device information and ad interactions (https://policies.google.com/technologies/partner-sites). Internet access is used for ads. Uninstalling removes all data. Contact: https://www.instagram.com/kn.wa.11
+The camera is used to recognise hand gestures and, in cursor mode, face, eye movement and blinks, processed on the device; no images are stored or sent. The AccessibilityService detects the foreground app, performs swipes and taps from your gestures and shows a hand overlay; screen content is not collected or shared. Only your settings are stored locally. The main screen shows Google AdMob ads, which may collect the advertising ID, IP address, device information and ad interactions (https://policies.google.com/technologies/partner-sites). Internet access is used for ads. Uninstalling removes all data. Contact: https://www.instagram.com/kn.wa.11
