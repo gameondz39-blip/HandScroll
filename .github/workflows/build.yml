@@ -17,13 +17,13 @@ jobs:
       - run: echo "$KEY" | base64 -d > HandScroll/app/upload.p12
         env:
           KEY: ${{ secrets.KEYSTORE_B64 }}
-      - run: gradle -p HandScroll assembleDebug bundleRelease -Dorg.gradle.jvmargs=-Xmx4g
+      - run: gradle -p HandScroll assembleRelease bundleRelease -Dorg.gradle.jvmargs=-Xmx4g
         env:
           KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
       - uses: actions/upload-artifact@v4
         with:
           name: HandScroll-APK
-          path: HandScroll/app/build/outputs/apk/debug/app-debug.apk
+          path: HandScroll/app/build/outputs/apk/release/app-release.apk
       - uses: actions/upload-artifact@v4
         with:
           name: HandScroll-PlayStore
